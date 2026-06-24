@@ -1,0 +1,9 @@
+.back{
+    background-color: antiquewhite;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+.back:hover{
+    transform: scale(1.01);
+    background-color: rgb(255, 229, 195);
+}
